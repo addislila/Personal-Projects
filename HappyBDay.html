@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Jayden</title>
+
+<style>
+
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(270deg, #f89296, #f18b6f, #a18cd1, #fbc2eb);
+    background-size: 800% 800%;
+
+    animation: gradientShift 10s ease infinite;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    }
+
+    header {
+        text-align: center;
+        padding: 20px;
+    }
+
+    header h1 {
+        color: #ff4b5c;
+        margin: 0;
+    }
+
+    .top-image {
+        display: block;
+        margin: 0 auto;
+        width: 350px;
+        border-radius: 15px;
+    }
+
+    main {
+        flex: 1;
+        text-align: center;
+        padding: 20px;
+    }
+
+    main h1 {
+        color: #ff4b5c;
+    }
+
+    p {
+        font-size: 1.2em;
+        color: #333;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .dog-img {
+        margin-top: 20px;
+        width: 300px;
+        border-radius: 15px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: rgba(255,255,255,0.6);
+        margin-top: auto;
+    }
+
+   @keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+    }
+</style>
+
+<script>
+    let name = prompt("Enter your name:");
+    let age = prompt("Enter your age:");
+
+    if (name === null || age === null) {
+        alert("Bruh at least type something 💀");
+    } else 
+         if (!name || !age) {
+        alert("Bruh at least type something 💀");
+    } else {
+        if (name.toLowerCase() !== "jayden") {
+            alert("Your NOT Jayden get the hell off my page!");
+        } else {
+            alert("Welcome Jayden 🎉 age " + age + "?? nice");
+        }
+    }
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Happy Birthday Jayden!</h1>
+</header>
+
+<img class="top-image" src="C:\Users\w3055925\Desktop\web-programming\images\BirthdayCake.jpeg" alt="Birthday Cake">
+
+<main>
+    <h1>To Jayden</h1>
+    <p>
+        Happy birthday! I hope you have a wonderful day filled with joy and laughter.
+        Please enjoy this small makeshift website! If I had more time I would've added
+        some hobbies, interests, etc. For now we will have to stick with this. Won't lie was tempted to add 
+        pizza places to the website. I hope you have a great day and a great year ahead! Happy birthday again!
+    </p>
+
+    <img class="dog-img" src="C:\Users\w3055925\Desktop\web-programming\images\happy-dog.jpg" alt="Happy Dog">
+</main>
+
+<div class="card">
+    <div class="balloons">🎈🎉🎈</div>
+    <h1>Happy Birthday, Jorden!</h1>
+    <p>Hope your day is awesome and full of fun 🎂</p>
+    <button onclick="alert('Have an amazing birthday, Jorden! 🎉')">
+        Click Me 🎁
+    </button>
+</div>
+
+<footer>
+    <p>&copy; 2026 Lila Addis. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
